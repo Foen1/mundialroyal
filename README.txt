@@ -3,12 +3,18 @@
 Creador: Ángel Cabrera
 
 ## Cómo usar
-1. Descomprime la carpeta.
-2. Abre `index.html` en el navegador.
-3. Mantén todos los archivos en la misma carpeta para que funcionen los enlaces, estilos y JavaScript.
+1. Abre `index.html` en tu navegador.
+2. Mantén todos los archivos en la misma carpeta.
+3. Para publicarlo en GitHub Pages, sube estos archivos a la raíz del repositorio.
+
+## Archivo principal
+- `index.html` debe quedar en la raíz del repositorio.
+- No subas archivos duplicados como `index(8).html`.
 
 ## Archivos incluidos
 - index.html
+- style.css
+- script.js
 - historia.html
 - inversion.html
 - economia.html
@@ -16,11 +22,3 @@ Creador: Ángel Cabrera
 - seguridad.html
 - ia.html
 - beneficios.html
-- style.css
-- script.js
-
-## Cambios realizados
-- Se mantuvo el diseño visual y el CSS.
-- Se eliminaron las secciones de evaluación del sitio.
-- Se simplificaron los textos para que suenen más naturales para un proyecto escolar.
-- Se dejó únicamente el nombre del creador: Ángel Cabrera.
